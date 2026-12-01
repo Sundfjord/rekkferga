@@ -637,8 +637,8 @@
         ],
         "geometry": {
           "coordinates": [
-            16.358023,
-            68.092993
+            16.357929,
+            68.093321
           ],
           "type": "Point"
         },
@@ -2457,7 +2457,7 @@
         ],
         "roads": []
       },
-      "name": "Brottøy ",
+      "name": "Brottøy",
       "relatedQuayIds": [
         "NSR:StopPlace:46829",
         "NSR:StopPlace:47481",
@@ -4265,7 +4265,7 @@
           }
         ]
       },
-      "name": "Hanøy ",
+      "name": "Hanøy",
       "relatedQuayIds": [
         "NSR:StopPlace:46829",
         "NSR:StopPlace:47481",
@@ -5831,7 +5831,7 @@
           }
         ]
       },
-      "name": "Kaljord ",
+      "name": "Kaljord",
       "relatedQuayIds": [
         "NSR:StopPlace:47481",
         "NSR:StopPlace:46966",
@@ -7646,8 +7646,8 @@
         ],
         "geometry": {
           "coordinates": [
-            8.6623,
-            63.869073
+            8.662623,
+            63.869027
           ],
           "type": "Point"
         },
@@ -10776,8 +10776,8 @@
         ],
         "geometry": {
           "coordinates": [
-            8.500437,
-            63.849586
+            8.499235,
+            63.849706
           ],
           "type": "Point"
         },
@@ -13074,7 +13074,7 @@
           }
         ]
       },
-      "name": "Ågskaret ferjekai",
+      "name": "Ågskardet ferjekai",
       "relatedQuayIds": [
         "NSR:StopPlace:48011"
       ]
@@ -13445,9 +13445,9 @@
         ],
         "roads": [
           {
-            "category": "F",
+            "category": "K",
             "name": "",
-            "number": "F3380"
+            "number": "K4"
           }
         ]
       },
@@ -13586,9 +13586,9 @@
         ],
         "roads": [
           {
-            "category": "F",
+            "category": "K",
             "name": "",
-            "number": "F3380"
+            "number": "K4"
           }
         ]
       },
